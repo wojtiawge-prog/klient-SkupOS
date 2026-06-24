@@ -1,0 +1,17 @@
+{
+  "name": "SkupOS — Portal Klienta",
+  "short_name": "Portal Klienta",
+  "description": "Portal klienta skupu: aktualne ceny i wysyłanie wycen.",
+  "lang": "pl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5f3",
+  "theme_color": "#c8743f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
